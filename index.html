@@ -504,7 +504,7 @@
         grid.innerHTML = "";
         list.forEach((it) => {
           let [img, name, spec, price, old] = it;
-          grid.innerHTML += `<div class="card"><img src="image/${img}" onclick="openImg(this.src)" onerror="this.src='image/IMG02.jpg'"><h3>${name}</h3><p class="spec">${spec}</p><div class="p">KSh ${parseInt(price).toLocaleString()} <s>KSh ${parseInt(old).toLocaleString()}</s></div><div class="stock">✅ In Stock • Free Install Nairobi</div><button class="mini-btn" onclick="buy()">BUY NOW</button><a class="mini-wa" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(WA_MSG)}">WhatsApp Order</a></div>`;
+          grid.innerHTML += `<div class="card"><img src="${img}" onclick="openImg(this.src)" onerror="this.src='IMG02.jpg'"><h3>${name}</h3><p class="spec">${spec}</p><div class="p">KSh ${parseInt(price).toLocaleString()} <s>KSh ${parseInt(old).toLocaleString()}</s></div><div class="stock">✅ In Stock • Free Install Nairobi</div><button class="mini-btn" onclick="buy()">BUY NOW</button><a class="mini-wa" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(WA_MSG)}">WhatsApp Order</a></div>`;
         });
       }
       render(items);
